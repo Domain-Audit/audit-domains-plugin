@@ -1,0 +1,23 @@
+{
+  "name": "audit-domains",
+  "displayName": "audit.domains",
+  "version": "1.0.0",
+  "description": "Domain-name values with the evidence behind them: deterministic appraisal ranges, recorded sales, a pre-purchase vet that reads the seller's own RFC 10023 _for-sale DNS price, registration checks, renewal triage and brand-perimeter audits. Read-only; needs no account or key.",
+  "author": {
+    "name": "audit.domains",
+    "url": "https://audit.domains/"
+  },
+  "homepage": "https://audit.domains/accuracy/",
+  "privacyPolicyUrl": "https://audit.domains/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "domains",
+    "domain-valuation",
+    "domain-appraisal",
+    "whois",
+    "rdap",
+    "dns",
+    "rfc-10023",
+    "domain-investing"
+  ]
+}

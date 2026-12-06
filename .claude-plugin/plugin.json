@@ -8,6 +8,7 @@
     "url": "https://audit.domains/"
   },
   "homepage": "https://audit.domains/accuracy/",
+  "repository": "https://github.com/FeatureMarski/audit-domains-plugin",
   "privacyPolicyUrl": "https://audit.domains/privacy/",
   "license": "MIT",
   "keywords": [

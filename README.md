@@ -6,7 +6,7 @@ people ask about domains: what a name is worth, whether an asking price is
 fair, which names are free to register, which renewals to keep, and how
 exposed a brand's domain perimeter is.
 
-It needs no account and no API key, and it never buys, lists or registers
+It needs no account and no sign-in, and it never buys, lists or registers
 anything.
 
 ## Install
@@ -52,7 +52,7 @@ nothing is rewritten or followed.
 
 The plugin connects to `https://audit.domains/mcp?profile=directory` over
 HTTP. That profile is read-only: every tool is annotated `readOnlyHint: true`
-and `destructiveHint: false`, it ignores any API key sent to it, and it never
+and `destructiveHint: false`, it sends nothing from your machine but the tool call, and it never
 starts a server-side appraisal run. It reads public registry, DNS, archive and
 certificate records to answer.
 

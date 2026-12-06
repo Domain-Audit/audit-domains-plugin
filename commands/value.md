@@ -3,7 +3,8 @@ description: Appraise one or more domain names with audit.domains (range, eviden
 argument-hint: <domain> [more domains]
 ---
 
-Appraise these domain names: $ARGUMENTS
+Appraise the domain names listed after ARGUMENTS at the end of this prompt.
+If none are listed, ask which names to appraise.
 
 Follow the appraise-domain skill. One name: `appraise_domain`. Two or more:
 `compare_domains`. Lead with each name's range, then the evidence, and quote

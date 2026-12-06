@@ -16,8 +16,8 @@ what the evidence supports, and what the public record shows.
    contact links exactly as returned. The price is indicative, never binding.
    No record means the owner has not said so in DNS, not that the name is
    unavailable.
-2. **Is the ask in range?** Call `preflight_vet` with the domain. Pass
-   `askUsd` only when the buyer gave you a price; otherwise the vet reads the
+2. **Is the ask in range?** Call `preflight_vet` with the domain. Set
+   the asking price only when the buyer gave you a price; otherwise the vet reads the
    owner's DNS price itself and labels its source `seller_dns`. Report the
    verdict (`ask_within_interval`, `ask_above_interval`, `ask_below_interval`,
    `no_ask_sourced` or `insufficient_evidence`) together with the numbers it
@@ -36,7 +36,7 @@ what the evidence supports, and what the public record shows.
   what the evidence supports, not a price to offer. End with the facts and
   the plain statement that the decision is the buyer's.
 - A source the tools could not read is UNKNOWN. Say so; never treat it as a
-  pass.
+  clean result.
 - Do not invent an ask. If neither the buyer nor the owner's DNS gives one,
   the verdict is `no_ask_sourced` and you say that.
 - A non-USD DNS price is reported as published and is not converted.

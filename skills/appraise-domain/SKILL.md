@@ -20,7 +20,7 @@ the same figure, so a figure you quote can be re-checked by anyone.
    can see the evidence.
 
 If the name is outside the published catalog, the tool says so and returns a
-link where the same engine runs in the reader's own browser at no cost. Pass
+link where the same engine runs in the reader's own browser at no cost. Give
 that link on; do not estimate a figure yourself.
 
 ## Several names

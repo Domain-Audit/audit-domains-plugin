@@ -78,8 +78,8 @@ The plugin files in this repository (skills, commands, agent, manifest and
 README) are licensed under the MIT License; see LICENSE.
 
 The MIT License does not cover the audit.domains name, logo or icon
-(the listing image in `.claude-plugin/`). They are trademarks of Audit.Domains and may not
-be used to brand another product or to imply endorsement. See NOTICE.
+(the listing image in `.claude-plugin/`). They are trademarks of
+Audit.Domains and may not be used to brand another product or to imply endorsement. See NOTICE.
 
 The plugin is a client for the audit.domains service. The service, its
 valuations, data and methodology are not part of this repository or this

@@ -72,6 +72,15 @@ certificate records to answer.
 Privacy policy: https://audit.domains/privacy/
 Support: https://audit.domains/contact/
 
-## License
+## License and trademarks
 
-MIT. See LICENSE.
+The plugin files in this repository (skills, commands, agent, manifest and
+README) are licensed under the MIT License; see LICENSE.
+
+The MIT License does not cover the audit.domains name, logo or icon
+(`.claude-plugin/icon.png`). They are trademarks of Audit.Domains and may not
+be used to brand another product or to imply endorsement. See NOTICE.
+
+The plugin is a client for the audit.domains service. The service, its
+valuations, data and methodology are not part of this repository or this
+license; use of the service is governed by https://audit.domains/terms/.

@@ -8,10 +8,7 @@
     "url": "https://audit.domains/"
   },
   "homepage": "https://audit.domains/accuracy/",
-  "documentationUrl": "https://audit.domains/developers/",
-  "supportUrl": "https://audit.domains/contact/",
   "privacyPolicyUrl": "https://audit.domains/privacy/",
-  "termsOfServiceUrl": "https://audit.domains/terms/",
   "license": "MIT",
   "keywords": [
     "domains",
@@ -22,9 +19,5 @@
     "dns",
     "rfc-10023",
     "domain-investing"
-  ],
-  "icon": "./.claude-plugin/icon.png",
-  "network": {
-    "hosts": ["audit.domains"]
-  }
+  ]
 }

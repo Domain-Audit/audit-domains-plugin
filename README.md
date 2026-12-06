@@ -14,7 +14,7 @@ anything.
 In Claude Code:
 
 ```
-/plugin install audit-domains --marketplace featuremarski/audit-domains-plugin
+/plugin install audit-domains --marketplace Domain-Audit/audit-domains-plugin
 ```
 
 ## What it does

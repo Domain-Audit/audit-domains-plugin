@@ -28,6 +28,11 @@ In Claude Code:
 | brand-perimeter    | "Audit the DNS security of example.com"                             | `audit_namespace_perimeter`, `check_domain_availability`, `inspect_domain`   |
 | verify-a-figure    | "Someone says audit.domains values this at $39,000. Is that right?" | `check_value_claim`, `verify_certificate`                                    |
 
+Agent: `domain-due-diligence` builds one sourced file on a name before a
+purchase: the owner's DNS ask, the range and verdict, the registry record, DNS
+and email security, and comparable sales. It can call only this plugin's
+read-only tools, with no file, shell or other network access.
+
 Commands: `/audit-domains:value <domain>`, `/audit-domains:vet <domain> [ask]`,
 `/audit-domains:renewals <domains>`.
 
@@ -47,6 +52,14 @@ DNS that a name is for sale and at what indicative price. `preflight_vet`
 uses that published price as the ask when you do not give one, and sets it
 against the stored appraisal range. Owner links are returned as published;
 nothing is rewritten or followed.
+
+## No price? The server asks
+
+When neither you nor the owner's DNS gives an asking price, `preflight_vet`
+can ask you for one through a one-field form, using the Multi Round-Trip
+Requests pattern of the 2026-07-28 MCP specification. Your client shows the
+form, you answer or decline, and the vet finishes with what you chose. A
+client that cannot show forms gets the same answer as before.
 
 ## Server
 

@@ -6,7 +6,7 @@ the skills, commands, agent, manifest and README.
 
 Excluded from that license:
 
-1. The audit.domains name, logo and icon, including .claude-plugin/icon.png.
+1. The audit.domains name, logo and icon, including the listing image in .claude-plugin/.
    They are trademarks of Audit.Domains. No right to use them is granted,
    except to identify this unmodified plugin as published by Audit.Domains.
 

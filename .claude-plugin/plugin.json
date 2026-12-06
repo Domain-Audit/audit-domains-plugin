@@ -19,5 +19,6 @@
     "dns",
     "rfc-10023",
     "domain-investing"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }

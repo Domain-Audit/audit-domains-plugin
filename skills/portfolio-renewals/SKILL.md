@@ -1,6 +1,6 @@
 ---
 name: portfolio-renewals
-description: Use when someone owns several domains and asks which to renew, which to drop, when they expire, or how to cut renewal costs.
+description: Use when someone owns several domain names and asks when they expire or which to renew, with each name's appraisal range beside its expiry date.
 ---
 
 # Renewal triage for a domain portfolio

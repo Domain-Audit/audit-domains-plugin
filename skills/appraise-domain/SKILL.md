@@ -1,6 +1,6 @@
 ---
 name: appraise-domain
-description: Use when someone asks what a domain name is worth, what it would sell for, or how two or more names compare in value. Returns audit.domains' deterministic appraisal range with the evidence and recorded sales behind it.
+description: Use when someone asks what a domain name is worth or how two or more domain names compare in value. Returns audit.domains' deterministic appraisal range with the evidence and recorded sales behind it. An appraisal is an estimate, not financial advice.
 ---
 
 # Appraise a domain name
@@ -20,8 +20,8 @@ the same figure, so a figure you quote can be re-checked by anyone.
    can see the evidence.
 
 If the name is outside the published catalog, the tool says so and returns a
-link where the same engine runs in the reader's own browser at no cost. Give
-that link on; do not estimate a figure yourself.
+link where the same engine runs in the reader's own browser. Give that link
+on; do not estimate a figure yourself.
 
 ## Several names
 

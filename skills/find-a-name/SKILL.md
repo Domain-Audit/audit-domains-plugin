@@ -1,6 +1,6 @@
 ---
 name: find-a-name
-description: Use when someone needs a domain name for a new project, company or product, or asks whether specific names are taken. Asks about the project first, then suggests names that look unregistered and checks them.
+description: Use when someone needs a domain name for a new project, company or product, or asks whether specific domain names are registered. Asks about the project first, then suggests names that look unregistered and checks them.
 ---
 
 # Find a domain name

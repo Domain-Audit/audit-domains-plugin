@@ -1,8 +1,8 @@
 {
   "name": "audit-domains",
   "displayName": "audit.domains",
-  "version": "1.1.0",
-  "description": "Domain-name values with the evidence behind them: deterministic appraisal ranges, recorded sales, a pre-purchase vet that reads the seller's own RFC 10023 _for-sale DNS price, registration checks, renewal triage and brand-perimeter audits. Read-only; needs no account or key.",
+  "version": "1.2.0",
+  "description": "Domain-name appraisal ranges with the evidence behind them: recorded sales, registration and expiry records, DNS and email-security checks, and a pre-purchase fact sheet that reads a seller's own _for-sale DNS record (RFC 10023). Read-only: no account, no key, and it never buys, lists or registers anything.",
   "author": {
     "name": "audit.domains",
     "url": "https://audit.domains/"
@@ -18,8 +18,8 @@
     "whois",
     "rdap",
     "dns",
-    "rfc-10023",
-    "domain-investing"
+    "email-security",
+    "rfc-10023"
   ],
   "icon": "./.claude-plugin/icon.png"
 }

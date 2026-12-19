@@ -1,16 +1,16 @@
-audit.domains Claude plugin
-Copyright (c) 2026 Audit.Domains, Peoria, Arizona, United States
+AuditDomains Claude plugin
+Copyright (c) 2026 AuditDomains, Peoria, Arizona, United States
 
 The MIT License in LICENSE applies to the plugin files in this repository:
-the skills, commands, agent, manifest and README.
+the skills, shortcuts, agent, manifest and README.
 
 Excluded from that license:
 
-1. The audit.domains name, logo and icon, including the listing image in .claude-plugin/.
-   They are trademarks of Audit.Domains. No right to use them is granted,
-   except to identify this unmodified plugin as published by Audit.Domains.
+1. The AuditDomains name, logo and listing image.
+   They are trademarks of AuditDomains. No right to use them is granted,
+   except to identify this unmodified plugin as published by AuditDomains.
 
-2. The audit.domains service at https://audit.domains/ and everything it
-   returns: valuations, figures, citations, recorded sales and other data,
-   and the methodology behind them. This repository does not contain them,
-   and use of the service is governed by https://audit.domains/terms/.
+2. The AuditDomains service and everything it returns: valuations, figures,
+   citations, recorded sales and other data, and the methodology behind
+   them. This repository does not contain them, and use of the service is
+   governed by the terms of service on the AuditDomains site.

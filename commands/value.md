@@ -1,5 +1,5 @@
 ---
-description: Appraise one or more domain names with audit.domains (range, evidence, recorded sales)
+description: Appraise one or more domain names with AuditDomains (range, evidence, recorded sales)
 argument-hint: <domain> [more domains]
 ---
 

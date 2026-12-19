@@ -12,7 +12,7 @@ what the evidence supports, and what the public record shows.
 
 1. **Is it for sale, and at what ask?** Call `check_for_sale_dns`. It reads
    the name's `_for-sale` TXT records, the convention described in RFC 10023
-   (https://www.rfc-editor.org/info/rfc10023) that owners use to say a name
+   that owners use to say a name
    is for sale. Report the owner's published price and
    contact links exactly as returned. The price is indicative, never binding.
    No record means the owner has not said so in DNS, not that the name is

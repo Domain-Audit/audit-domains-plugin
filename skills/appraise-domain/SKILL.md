@@ -1,11 +1,11 @@
 ---
 name: appraise-domain
-description: Use when someone asks what a domain name is worth or how two or more domain names compare in value. Returns audit.domains' deterministic appraisal range with the evidence and recorded sales behind it. An appraisal is an estimate, not financial advice.
+description: Use when someone asks what a domain name is worth or how two or more domain names compare in value. Returns AuditDomains' deterministic appraisal range with the evidence and recorded sales behind it. An appraisal is an estimate, not financial advice.
 ---
 
 # Appraise a domain name
 
-audit.domains prices a name deterministically: the same name always returns
+AuditDomains prices a name deterministically: the same name always returns
 the same figure, so a figure you quote can be re-checked by anyone.
 
 ## One name
@@ -16,7 +16,7 @@ the same figure, so a figure you quote can be re-checked by anyone.
    tool returns it for that reason.
 3. If the answer includes recorded comparable sales, name two or three with
    their year and price. If it includes none, say so; do not invent comps.
-4. Quote the returned `citeAs.text` and link the report page so the reader
+4. Quote the citation text the answer returns under citeAs, and link the report page so the reader
    can see the evidence.
 
 If the name is outside the published catalog, the tool says so and returns a
@@ -34,8 +34,8 @@ separate them, and the tool reports it that way.
 ## What the score is not
 
 The engine's internal 0 to 100 score is a model score, not a probability of
-sale. Never present it as "an 80% chance". For measured accuracy, link
-https://audit.domains/accuracy/.
+sale. Never present it as "an 80% chance". For measured accuracy, point to
+the accuracy page that the server's own instructions link.
 
 ## Market context
 

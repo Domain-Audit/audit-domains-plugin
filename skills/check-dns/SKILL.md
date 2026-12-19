@@ -5,8 +5,8 @@ description: Use when someone asks what a named domain's DNS records are (MX, TX
 
 # Check a domain's DNS
 
-1. Take the name as given: a domain (example.com), a host (www.example.com)
-   or a record name (\_dmarc.example.com). A pasted URL is fine.
+1. Take the name as given: a domain, a host name under it, or a record name
+   such as the DMARC record's. A pasted link is fine.
 2. Call `dns_lookup` with the name. Add `types` only when the person asked
    about specific records, for example MX and TXT for mail.
 3. Answer the question first, from the returned records and findings: for

@@ -11,7 +11,7 @@ Ask, in one message, for what the reader has not already said:
 
 - what the project does and who it is for;
 - two to five words that describe it;
-- preferred extensions (.com, .ai, .io and so on) and any length limit.
+- preferred extensions (such as com, ai or io) and any length limit.
 
 ## 2. Suggest and check
 

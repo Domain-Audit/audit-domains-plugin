@@ -1,7 +1,7 @@
 {
   "name": "audit-domains",
   "displayName": "AuditDomains",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Domain-name appraisal ranges with the evidence behind them: recorded sales, registration and expiry records, DNS and email-security checks, and a pre-purchase fact sheet that reads a seller's own _for-sale DNS record (RFC 10023). Read-only: no account, no key, and it never buys, lists or registers anything.",
   "author": {
     "name": "AuditDomains",
@@ -20,6 +20,5 @@
     "dns",
     "email-security",
     "rfc-10023"
-  ],
-  "icon": "./.claude-plugin/icon.png"
+  ]
 }

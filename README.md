@@ -39,7 +39,7 @@ price band, is published on the AuditDomains accuracy page.
 
 ## Is it for sale? RFC 10023
 
-`check_for_sale_dns` reads a domain's own for-sale TXT records, the
+`check_for_sale_dns` reads a domain's own `_for-sale` TXT records, the
 convention described in RFC 10023 (Informational, July 2026), which lets an
 owner say in DNS that a name is for sale and at what indicative price.
 `preflight_vet` uses that published price as the ask when you do not give

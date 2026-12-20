@@ -2,7 +2,7 @@
   "mcpServers": {
     "audit-domains": {
       "type": "http",
-      "url": "https://audit.domains/mcp?profile=directory"
+      "url": "https://audit.domains/mcp/directory"
     }
   }
 }

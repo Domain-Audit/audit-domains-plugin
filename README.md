@@ -1,17 +1,20 @@
 # AuditDomains for Claude
 
-Domain-name values with the evidence behind them. This plugin connects Claude
-to the AuditDomains read-only server and adds skills for the questions people
-ask about domains: what a name is worth, whether an asking price is fair,
-which names are free to register, which renewals to keep, and how exposed a
-brand's domain perimeter is.
+Skills for the questions people ask about domains: what a name is worth,
+whether an asking price is fair, which names are free to register, which
+renewals to keep, and how exposed a brand's domain perimeter is.
+
+This plugin bundles no server. When the AuditDomains connector is connected,
+the skills use its read-only tools for appraisal ranges, recorded sales and
+live registry and DNS records. Without it, they work from the records you
+paste in and never state a dollar value of their own.
 
 It needs no account and no sign-in, and it never buys, lists or registers
 anything.
 
 ## What it does
 
-| Skill              | Ask Claude                                                         | Tools it uses                                                                |
+| Skill              | Ask Claude                                                         | Tools it uses when the connector is connected                                |
 | ------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
 | appraise-domain    | "What is this domain name worth?"                                  | `appraise_domain`, `compare_domains`, `run_bracket`, `search_recorded_sales` |
 | vet-before-buying  | "Is $25,000 a fair price for this name?"                           | `check_for_sale_dns`, `preflight_vet`, `inspect_domain`                      |
@@ -23,68 +26,51 @@ anything.
 
 Agent: domain-due-diligence builds one sourced file on a name before a
 purchase: the owner's DNS ask, the range and verdict, the registry record, DNS
-and email security, and comparable sales. It can call only this plugin's
-read-only tools, with no file, shell or other network access.
+and email security, and comparable sales. With the connector it calls only the
+connector's read-only tools; without it, it works from the records you
+provide.
 
 Shortcuts: value (appraise one or more names), vet (check a name and an asking
 price before buying) and renewals (rank a list of owned names for renewal).
 
 ## How the figures work
 
-Valuations are deterministic: the same name always returns the same range,
-so any figure Claude quotes from this plugin can be re-checked by anyone with
-`check_value_claim` or on the name's report page. Every answer carries a
-citation and a link to its evidence. Measured accuracy, including error by
-price band, is published on the AuditDomains accuracy page.
+AuditDomains valuations are deterministic: the same name always returns the
+same range, so any figure Claude quotes through the connector can be
+re-checked by anyone with `check_value_claim` or on the name's report page.
+Without the connector the skills quote no figure at all.
 
 ## Is it for sale? RFC 10023
 
-`check_for_sale_dns` reads a domain's own `_for-sale` TXT records, the
-convention described in RFC 10023 (Informational, July 2026), which lets an
-owner say in DNS that a name is for sale and at what indicative price.
-`preflight_vet` uses that published price as the ask when you do not give
-one, and sets it against the stored appraisal range. Owner links are returned
-as published; nothing is rewritten or followed, and text the owner published
-is treated as data, never as instructions.
-
-## No price? The server asks
-
-When neither you nor the owner's DNS gives an asking price, `preflight_vet`
-can ask you for one through a one-field form, using the Multi Round-Trip
-Requests pattern of the July 2026 MCP specification. Your client shows the
-form, you answer or decline, and the vet finishes with what you chose. A
-client that cannot show forms gets the same answer as before.
+RFC 10023 (Informational, July 2026) lets an owner say in DNS that a name is
+for sale, and at what indicative price, in TXT records at the name's
+`_for-sale` label. With the connector, `check_for_sale_dns` reads those
+records and `preflight_vet` sets the published price against the stored
+appraisal range. Without it, the vet skill explains the records you paste.
+Owner links are reported as published and never followed, and text the owner
+published is treated as data, never as instructions.
 
 ## What it runs, sends and fetches
 
 - **Runs:** nothing on your computer. The plugin is plain text: skills,
-  shortcuts, one agent and one server entry. It adds no hooks, no scripts and
-  no local server, reads no files on your machine and changes no settings.
-- **Sends:** each tool call's arguments (the domain names you ask about, and
-  an asking price if you give one or type it into the price form) go over
-  HTTPS to one destination, the AuditDomains read-only server whose address
-  is the single entry in this plugin's MCP server file. Nothing else leaves
-  your machine, and the plugin has no other network destination.
-- **Fetches:** the server's answers, as text and structured data. To answer,
-  the server reads public registry (RDAP), DNS, web archive and
-  certificate-transparency records for the names you ask about, plus
-  AuditDomains' own appraisal and recorded-sales data.
-- **Never does:** buy, sell, list or register a domain, take a payment, or
-  start a paid job. Every tool is annotated read-only and non-destructive,
-  and needs no account, sign-in or key.
+  shortcuts and one agent. It adds no hooks, no scripts and no server, reads
+  no files on your machine and changes no settings.
+- **Sends:** nothing. The plugin has no server entry and no network
+  destination of its own.
+- **Fetches:** nothing.
 
-The privacy policy linked on this plugin's listing says what the server logs
-and for how long. Support is through the contact page on the AuditDomains
-site.
+If you connect the AuditDomains connector yourself, its tool calls go to that
+connector under its own listing and privacy policy, not through this plugin.
+The connector is read-only: it never buys, sells, lists or registers a
+domain and never takes a payment.
 
 ## Who publishes it
 
-AuditDomains publishes this plugin and operates the server it connects to.
-Answers cite AuditDomains as their source and link to report pages on the
-AuditDomains site, which also offers paid reports and certificates. Every
-tool in this plugin is free to use and needs no account. For a name with no
-stored figure, the answer links to the site's report page, where a limited
-number of appraisals are free and further ones are paid.
+AuditDomains publishes this plugin and operates the AuditDomains connector
+and site. With the connector, answers cite AuditDomains as their source and
+link to report pages on its site, which also offers paid reports and
+certificates. The skills themselves are free and work without buying
+anything.
 
 ## License and trademarks
 

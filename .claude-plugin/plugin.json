@@ -2,7 +2,7 @@
   "name": "audit-domains",
   "displayName": "AuditDomains",
   "version": "1.2.4",
-  "description": "Domain-name appraisal ranges with the evidence behind them: recorded sales, registration and expiry records, DNS and email-security checks, and a pre-purchase fact sheet that reads a seller's own _for-sale DNS record (RFC 10023). Read-only: no account, no key, and it never buys, lists or registers anything. Published by AuditDomains, the operator of the service: answers cite it and link to its report pages, where paid reports are also offered.",
+  "description": "Skills for domain-name questions: what drives a name's value, whether an asking price is supported, which renewals to keep, how to read DNS and email-security records, and how to read a seller's own _for-sale DNS record (RFC 10023). Bundles no server and sends nothing. With the AuditDomains connector connected, the skills use its read-only tools for appraisal ranges, recorded sales and live records. Published by AuditDomains, the operator of that service.",
   "author": {
     "name": "AuditDomains",
     "url": "https://audit.domains/"

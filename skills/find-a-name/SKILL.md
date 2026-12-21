@@ -25,8 +25,10 @@ Ask, in one message, for what the reader has not already said:
 
 ## 3. Rank the shortlist
 
-For three to eight finalists, call `run_bracket` to rank them on their
-appraisal ranges, and say where ranges overlap.
+For two to ten finalists, call `compare_domains` to rank them on their
+appraisal ranges, and say where ranges overlap. A name with no stored figure
+returns no range: say so, and set those names side by side on length, clarity
+and extension instead.
 
 ## Rules
 

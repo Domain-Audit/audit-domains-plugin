@@ -3,7 +3,7 @@
 Domain-name values with the evidence behind them. This plugin connects Claude
 to the AuditDomains read-only server and adds skills for the questions people
 ask about domains: what a name is worth, whether an asking price is fair,
-which names are free to register, which renewals to keep, and how exposed a
+which names look unregistered, which renewals to keep, and how exposed a
 brand's domain perimeter is.
 
 It needs no account and no sign-in, and it never buys, lists or registers
@@ -15,7 +15,7 @@ anything.
 | ------------------ | ------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
 | appraise-domain    | "What is this domain name worth?"                                  | `appraise_domain`, `compare_domains`, `run_bracket`, `search_recorded_sales` |
 | vet-before-buying  | "Is $25,000 a fair price for this name?"                           | `check_for_sale_dns`, `preflight_vet`, `inspect_domain`                      |
-| find-a-name        | "Find a name for my coffee robot startup"                          | `suggest_available_names`, `check_domain_availability`, `run_bracket`        |
+| find-a-name        | "Find a name for my coffee robot startup"                          | `suggest_available_names`, `check_domain_availability`, `compare_domains`    |
 | portfolio-renewals | "Which of these should I renew?"                                   | `check_portfolio_renewals`, `compare_domains`                                |
 | brand-perimeter    | "Audit the DNS security of my brand's domain"                      | `audit_namespace_perimeter`, `check_domain_availability`, `inspect_domain`   |
 | verify-a-figure    | "Someone says AuditDomains values this at $39,000. Is that right?" | `check_value_claim`, `verify_certificate`                                    |
@@ -23,18 +23,21 @@ anything.
 
 Agent: domain-due-diligence builds one sourced file on a name before a
 purchase: the owner's DNS ask, the range and verdict, the registry record, DNS
-and email security, and comparable sales. It can call only this plugin's
-read-only tools, with no file, shell or other network access.
+and email security, and comparable sales. It is instructed to use only
+this plugin's read-only tools and not to touch files, run programs or reach
+other sites.
 
 Shortcuts: value (appraise one or more names), vet (check a name and an asking
 price before buying) and renewals (rank a list of owned names for renewal).
 
 ## How the figures work
 
-Valuations are deterministic: the same name always returns the same range,
-so any figure Claude quotes from this plugin can be re-checked by anyone with
-`check_value_claim` or on the name's report page. Every answer carries a
-citation and a link to its evidence. Measured accuracy, including error by
+Valuations are deterministic: for a given methodology and data edition, the
+same name returns the same range, so a figure Claude quotes from this plugin
+can be re-checked with `check_value_claim` or on the name's report page. A
+range is a model estimate from recorded sales, not a certified appraisal and
+not financial advice. Every answer carries a citation and a link to its
+evidence. Measured accuracy, including error by
 price band, is published on the AuditDomains accuracy page.
 
 ## Is it for sale? RFC 10023
@@ -53,7 +56,7 @@ When neither you nor the owner's DNS gives an asking price, `preflight_vet`
 can ask you for one through a one-field form, using the Multi Round-Trip
 Requests pattern of the July 2026 MCP specification. Your client shows the
 form, you answer or decline, and the vet finishes with what you chose. A
-client that cannot show forms gets the same answer as before.
+client that cannot show forms gets the verdict `no_ask_sourced` instead.
 
 ## What it runs, sends and fetches
 
@@ -67,14 +70,16 @@ client that cannot show forms gets the same answer as before.
   your machine, and the plugin has no other network destination.
 - **Fetches:** the server's answers, as text and structured data. To answer,
   the server reads public registry (RDAP), DNS, web archive and
-  certificate-transparency records for the names you ask about, plus
-  AuditDomains' own appraisal and recorded-sales data.
+  certificate-transparency records for the names you ask about, may look up
+  part of a name on Wikipedia, and uses AuditDomains' own appraisal and
+  recorded-sales data.
 - **Never does:** buy, sell, list or register a domain, take a payment, or
   start a paid job. Every tool is annotated read-only and non-destructive,
   and needs no account, sign-in or key.
 
-The privacy policy linked on this plugin's listing says what the server logs
-and for how long. Support is through the contact page on the AuditDomains
+The server records usage counts (tool name, outcome and a hashed caller
+address) with its analytics provider. The privacy policy linked on this
+plugin's listing says what is logged and for how long. Support is through the contact page on the AuditDomains
 site.
 
 ## Who publishes it

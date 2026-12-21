@@ -55,25 +55,36 @@ Requests pattern of the July 2026 MCP specification. Your client shows the
 form, you answer or decline, and the vet finishes with what you chose. A
 client that cannot show forms gets the same answer as before.
 
-## Server, data and network
+## What it runs, sends and fetches
 
-The plugin connects to one remote MCP server, AuditDomains' own read-only
-directory server, over HTTPS. It adds no hooks, runs nothing on your
-computer, reads no files on your machine and changes no settings.
-
-- **What is sent:** each tool call's arguments (the domain names you ask
-  about, and an asking price if you give one or type it into the price
-  form), as for any MCP connector. Nothing else from your machine.
-- **What the server reads to answer:** public registry (RDAP), DNS, web
-  archive and certificate-transparency records for the names you ask about,
-  plus AuditDomains' own appraisal and recorded-sales data.
-- **What it never does:** buy, sell, list or register a domain, take a
-  payment, or start a paid job. Every tool is annotated read-only and
-  non-destructive, and needs no account, sign-in or key.
+- **Runs:** nothing on your computer. The plugin is plain text: skills,
+  shortcuts, one agent and one server entry. It adds no hooks, no scripts and
+  no local server, reads no files on your machine and changes no settings.
+- **Sends:** each tool call's arguments (the domain names you ask about, and
+  an asking price if you give one or type it into the price form) go over
+  HTTPS to one destination, the AuditDomains read-only server whose address
+  is the single entry in this plugin's MCP server file. Nothing else leaves
+  your machine, and the plugin has no other network destination.
+- **Fetches:** the server's answers, as text and structured data. To answer,
+  the server reads public registry (RDAP), DNS, web archive and
+  certificate-transparency records for the names you ask about, plus
+  AuditDomains' own appraisal and recorded-sales data.
+- **Never does:** buy, sell, list or register a domain, take a payment, or
+  start a paid job. Every tool is annotated read-only and non-destructive,
+  and needs no account, sign-in or key.
 
 The privacy policy linked on this plugin's listing says what the server logs
 and for how long. Support is through the contact page on the AuditDomains
 site.
+
+## Who publishes it
+
+AuditDomains publishes this plugin and operates the server it connects to.
+Answers cite AuditDomains as their source and link to report pages on the
+AuditDomains site, which also offers paid reports and certificates. Every
+tool in this plugin is free to use and needs no account. For a name with no
+stored figure, the answer links to the site's report page, where a limited
+number of appraisals are free and further ones are paid.
 
 ## License and trademarks
 

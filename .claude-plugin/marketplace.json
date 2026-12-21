@@ -9,8 +9,8 @@
     {
       "name": "audit-domains",
       "source": "./",
-      "description": "Domain-name appraisal ranges with the evidence behind them: recorded sales, registration and expiry records, DNS and email-security checks, and a pre-purchase fact sheet that reads a seller's own _for-sale DNS record (RFC 10023). Read-only: no account, no key, and it never buys, lists or registers anything.",
-      "version": "1.2.3"
+      "description": "Domain-name appraisal ranges with the evidence behind them: recorded sales, registration and expiry records, DNS and email-security checks, and a pre-purchase fact sheet that reads a seller's own _for-sale DNS record (RFC 10023). Read-only: no account, no key, and it never buys, lists or registers anything. Published by AuditDomains, the operator of the service: answers cite it and link to its report pages, where paid reports are also offered.",
+      "version": "1.2.4"
     }
   ]
 }

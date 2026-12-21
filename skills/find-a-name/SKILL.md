@@ -1,12 +1,9 @@
 ---
 name: find-a-name
-description: Use when someone needs a domain name for a new project, company or product, or asks whether specific domain names are registered. Asks about the project first, then suggests names; registration is checked live with the AuditDomains connector when connected, and left as unchecked otherwise.
+description: Use when someone needs a domain name for a new project, company or product, or asks whether specific domain names are registered. Asks about the project first, then suggests names that look unregistered and checks them.
 ---
 
 # Find a domain name
-
-If the AuditDomains tools are not available in this conversation, follow
-"Without the AuditDomains tools" at the end instead of the tool steps.
 
 ## 1. Ask before suggesting
 
@@ -37,13 +34,3 @@ appraisal ranges, and say where ranges overlap.
   registrar. Say so once.
 - Do not claim a name is trademark-free. Suggest the reader search the
   trademark office for their market before they commit.
-
-## Without the AuditDomains tools
-
-- Ask the same questions, then propose ten to fifteen names built from the
-  person's keywords: the words joined, paired, and with short prefixes or
-  suffixes.
-- Mark every name "registration not checked". Never call a name available,
-  free or unregistered; the person checks each one at a registrar.
-- Rank the shortlist on what the names themselves show (length, clarity,
-  how easily each is said and spelled), and state no dollar values.

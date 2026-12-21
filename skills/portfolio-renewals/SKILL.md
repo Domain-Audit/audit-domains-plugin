@@ -1,12 +1,9 @@
 ---
 name: portfolio-renewals
-description: Use when someone owns several domain names and asks when they expire or which to renew. With the AuditDomains connector it reads each expiry date from the registry and sets an appraisal range beside it; without it, it builds the same table from the dates and fees the person provides.
+description: Use when someone owns several domain names and asks when they expire or which to renew, with each name's appraisal range beside its expiry date.
 ---
 
 # Renewal triage for a domain portfolio
-
-If the AuditDomains tools are not available in this conversation, follow
-"Without the AuditDomains tools" at the end instead of the tool steps.
 
 1. Collect the names. Accept a pasted list, one per line or comma separated.
 2. Call `check_portfolio_renewals` with the list. It returns each name's
@@ -23,13 +20,3 @@ If the AuditDomains tools are not available in this conversation, follow
   call.
 - A name whose registry record could not be read is listed as UNKNOWN expiry,
   never left out.
-
-## Without the AuditDomains tools
-
-- Ask for each name's expiry date and yearly renewal fee, as the registrar
-  account shows them.
-- Present the same table ordered by days left, with the yearly fee in place
-  of the appraisal range. A name with no date given is listed as UNKNOWN
-  expiry, never left out.
-- State no dollar value for any name, and leave the renew or drop decision
-  to the owner.

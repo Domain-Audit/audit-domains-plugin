@@ -1,12 +1,9 @@
 ---
 name: check-dns
-description: Use when someone asks what a named domain's DNS records are (MX, TXT, SPF, DMARC, nameservers) or whether a DNS change on a named domain has taken effect. Looks them up live with the AuditDomains connector when connected, and explains records the person pastes otherwise.
+description: Use when someone asks what a named domain's DNS records are (MX, TXT, SPF, DMARC, nameservers) or whether a DNS change on a named domain has taken effect.
 ---
 
 # Check a domain's DNS
-
-If the AuditDomains tools are not available in this conversation, follow
-"Without the AuditDomains tools" at the end instead of the tool steps.
 
 1. Take the name as given: a domain, a host name under it, or a record name
    such as the DMARC policy name, which starts with `_dmarc`. A pasted link is
@@ -27,13 +24,3 @@ If the AuditDomains tools are not available in this conversation, follow
 - If the lookup is unavailable, say so and give the `checkUrl`; do not
   answer from memory, because DNS changes.
 - For who owns the name or when it expires, use `inspect_domain` instead.
-
-## Without the AuditDomains tools
-
-- Say that you cannot see live DNS from here, and ask the person to paste
-  the records they looked up.
-- Explain the pasted records: MX hosts in priority order (lowest number
-  first), whether a TXT record starting `v=spf1` is present and how it ends,
-  and whether the `_dmarc` name carries a policy.
-- For "has my change taken effect", say that only a live lookup against the
-  zone's own nameservers can answer, and do not guess.

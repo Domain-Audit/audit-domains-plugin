@@ -1,5 +1,5 @@
 ---
-description: Appraise one or more domain names with AuditDomains (range, evidence, recorded sales)
+description: Appraise one or more domain names with AuditDomains (range, evidence, recorded sales where available)
 argument-hint: <domain> [more domains]
 ---
 
@@ -9,6 +9,3 @@ If none are listed, ask which names to appraise.
 Follow the appraise-domain skill. One name: `appraise_domain`. Two or more:
 `compare_domains`. Lead with each name's range, then the evidence, and quote
 the returned citeAs text.
-
-If the AuditDomains tools are not available in this conversation, follow the
-skill's section for working without them.

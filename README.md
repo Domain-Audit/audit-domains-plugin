@@ -60,9 +60,12 @@ client that cannot show forms gets the verdict `no_ask_sourced` instead.
 
 ## What it runs, sends and fetches
 
-- **Runs:** nothing on your computer. The plugin is plain text: skills,
-  shortcuts, one agent and one server entry. It adds no hooks, no scripts and
-  no local server, reads no files on your machine and changes no settings.
+- **Runs:** the plugin itself is plain text: skills, shortcuts, one agent and
+  one server entry. It adds no hooks, no scripts and no local server, reads no
+  files on your machine and changes no settings. In an app that shows cards,
+  some answers come with one: a small page from the same server, held in the
+  app's own sandbox, whose script runs there only to show or work out the
+  answer.
 - **Sends:** each tool call's arguments (the domain names you ask about, and
   an asking price if you give one or type it into the price form) go over
   HTTPS to one destination, the AuditDomains read-only server whose address

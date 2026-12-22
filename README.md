@@ -37,8 +37,8 @@ same name returns the same range, so a figure Claude quotes from this plugin
 can be re-checked with `check_value_claim` or on the name's report page. A
 range is a model estimate from recorded sales, not a certified appraisal and
 not financial advice. Every answer carries a citation and a link to its
-evidence. Measured accuracy, including error by
-price band, is published on the AuditDomains accuracy page.
+evidence. Measured accuracy, including error by price band, is published on
+the AuditDomains accuracy page.
 
 ## Is it for sale? RFC 10023
 
@@ -77,10 +77,10 @@ client that cannot show forms gets the verdict `no_ask_sourced` instead.
   start a paid job. Every tool is annotated read-only and non-destructive,
   and needs no account, sign-in or key.
 
-The server records usage counts (tool name, outcome and a hashed caller
-address) with its analytics provider. The privacy policy linked on this
-plugin's listing says what is logged and for how long. Support is through the contact page on the AuditDomains
-site.
+The server records usage counts (tool name, outcome, the connecting app's
+name and type, and a hashed caller address) with its analytics provider. The
+privacy policy linked on this plugin's listing says what is logged and for how
+long. Support is through the contact page on the AuditDomains site.
 
 ## Who publishes it
 
